@@ -1,6 +1,6 @@
 # **NUC Key:**
 
-As mentioned earlier, to access the bot **it is necessary to buy an access key**, your server will not have access to features unless you purchase a key and setup your server properly. To purchase a key, join the support server, and open a ticket. As soon as someone answers you, explain that you would like to obtain an access key, an administrator+ will provide you the link to a t-shirt. One of the owners will join your roblox group using the bot account, you must ensure the bot is allowed to manage the rank of members (The bot will not promote/demote members upon reaching the required XP for each rank otherwise).
+As mentioned earlier, to access the bot **it is necessary to buy an access key**, your server will not have access to features unless you purchase a key and setup your server properly. To purchase a key, join the support server, and open a ticket. As soon as someone answers you, explain that you would like to obtain an access key, an administrator+ will provide you the link to a t-shirt. As soon as you buy the t-shirt, one of the owners will join your roblox group using the bot account, you must ensure the bot is allowed to manage the rank of members (The bot will not promote/demote members upon reaching the required XP for each rank otherwise).
 
 
 ***
