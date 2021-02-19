@@ -51,3 +51,7 @@ Users with the "Owner" permission are allowed to run the following commands:
 - `bind (GroupID)`
 
 - `unbind`
+
+## Log channel:
+
+-- You can create a log channel for your server by creating a channel named `promo-demo-logs`.
