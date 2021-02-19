@@ -61,4 +61,4 @@ Users with the "Owner" permission are allowed to run the following commands:
 
 ## Log channel:
 
-- You can setup a NUC logging channel for your server by creating a channel named `nuc-audit`.
+- Logging will be set up later on.
