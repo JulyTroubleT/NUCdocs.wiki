@@ -1,6 +1,6 @@
 # Basic Commands:
 
-**The Nexus United Clans has 21 basic commands (There are 26 commands, but 5 of them are not available to the public). The commands are listed below, each has a basic explanation of how to use it and what permissions are required.**
+**The Nexus United Clans has 21 basic commands (There are 26 commands, but 7 of them are not available to the public). The commands are listed below, each has a basic explanation of how to use it and what permissions are required.**
 
 NUC prefix(es): `-` and `:`
 
@@ -9,15 +9,17 @@ NUC prefix(es): `-` and `:`
 ### Member+
 Users with the "member" permission are allowed to run the following commands: 
 
-- `xp [username/@user]`
+- `blacklist`
+
+- `checkpremium`
+
+- `help`
 
 - `leaderboard`
 
 - `ping`
 
 - `ranks`
-
-- `checkpremium`
 
 - `reverify (username)`
 
@@ -26,6 +28,8 @@ Users with the "member" permission are allowed to run the following commands:
 - `uptime`
 
 - `verify (username)`
+
+- `xp [username/@user]`
 
 ### Officer+
 Users with the "officer" permission are allowed to run the following commands:
@@ -51,6 +55,9 @@ Users with the "Owner" permission are allowed to run the following commands:
 - `bind (group ID)`
 
 - `unbind`
+
+- `api [generate/delete]`
+
 
 ## Log channel:
 
