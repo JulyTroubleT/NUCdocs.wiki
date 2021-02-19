@@ -1,6 +1,6 @@
 # Basic Commands:
 
-The Nexus United Clans has 16 basic commands (There are 22 commands, but 6 of them are not available to the public). The commands are listed below, each has a basic explanation of how to use it and what permissions are required.
+**The Nexus United Clans has 16 basic commands (There are 22 commands, but 6 of them are not available to the public). The commands are listed below, each has a basic explanation of how to use it and what permissions are required.**
 
 NUC prefix(es): `-` and `:`
 
