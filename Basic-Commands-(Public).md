@@ -61,4 +61,4 @@ Users with the "Owner" permission are allowed to run the following commands:
 
 ## Log channel:
 
-- Logging will be set up later on.
+- Logging will be worked with later on.
