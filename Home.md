@@ -2,4 +2,3 @@
 **Official documentation for the Nexus United Clans bot.**
 
 Hi! Welcome to the official documentation of the Nexus United Clans, this repository was created in order to assist users when using the bot, since many customers experience difficulties (Especially during the server setup and key purchase). Unfortunately, in order to access the bot features, it is necessary to pay. It costs about 350 robux *(The price may increase, as there are some extra functions that can be added).*
-
