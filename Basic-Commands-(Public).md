@@ -1,6 +1,6 @@
 # Basic Commands:
 
-**The Nexus United Clans has 16 basic commands (There are 22 commands, but 6 of them are not available to the public). The commands are listed below, each has a basic explanation of how to use it and what permissions are required.**
+**The Nexus United Clans has 21 basic commands (There are 26 commands, but 5 of them are not available to the public). The commands are listed below, each has a basic explanation of how to use it and what permissions are required.**
 
 NUC prefix(es): `-` and `:`
 
@@ -9,7 +9,7 @@ NUC prefix(es): `-` and `:`
 ### Member+
 Users with the "member" permission are allowed to run the following commands: 
 
-- `XP [Username] `
+- `xp [username/@user]`
 
 - `leaderboard`
 
@@ -19,13 +19,13 @@ Users with the "member" permission are allowed to run the following commands:
 
 - `checkpremium`
 
-- `reverify (Username)`
+- `reverify (username)`
 
-- `userinfo (@user)`
+- `userinfo [@user]`
 
 - `uptime`
 
-- `verify (Username)`
+- `verify (username)`
 
 ### Officer+
 Users with the "officer" permission are allowed to run the following commands:
@@ -43,15 +43,15 @@ Users with the "HiCOM" permission are allowed to run the following commands:
 
 - `whitelist (key)`
 
-- `blacklist (add/remove) (username) (reason)`
+- `blacklist (add/remove) (username) [(reason)]`
 
 ### Owner+
 Users with the "Owner" permission are allowed to run the following commands:
 
-- `bind (GroupID)`
+- `bind (group ID)`
 
 - `unbind`
 
 ## Log channel:
 
-- You can setup a NUC logging channel for your server by creating a channel named `promo-demo-logs`.
+- You can setup a NUC logging channel for your server by creating a channel named `nuc-audit`.
