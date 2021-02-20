@@ -15,5 +15,4 @@ Now that you know how to buy the key, let's move on to a more difficult topic, *
 - The bot will DM you, follow the instructions given by the bot, this part of the setup is basically about permissions.
 - After finishing the bind process, contact an administrator+ and ask for your key, as soon as you receive it, run `-whitelist (Key)`.
 
-
-
+**Note:** You will need a new access key if you unbind the group after using the `whitelist` command.
